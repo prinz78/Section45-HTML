@@ -11,6 +11,9 @@
     <p>ceci est le contenus de l'article</p>
 <!--pour metre une ligne <hr>-->
     <hr>
+<!--pour metre un ellement directement dans une nouvelle ligne on utilise <br>-->
+    <br>
+
     <h2>Le traitement de texte</h2>
 <!--    pour le formatage de texte on utilise la balise <i></i> pour mettre le texte en-->
 <!--    italique, la balise <mark></mark> pour marker le texte <del></del> pour barer le texte-->
@@ -73,6 +76,40 @@ ordonee-->
         la société Red Hat. Elle est donc quasiment
         identique à celle-ci et se veut 100 % compatible d'un point de vue binaire[3]. </p> <br>
             </div>
+            <hr>
+        <h2>Les images</h2>
+
+            <h3>Les images repertoire local </h3>
+
+<!--la balise pour integrer une image dans une page HTML est <a></a> il y a des attributs  de base qui somt-->
+<!--src="lien_relative_repertoire_local" alt="nom_de_image" pour les autres atribut il faut consulter la-->
+<!--documentation-->
+                <img src="/assets/berserk.jpg" alt="Berserk!" height="300px" width="200px">
+
+            <h3>Les images avec lien Url internet</h3>
+<!--la balise pour integrer une image dans une page HTML est <a></a> il y a des attributs  de base qui sont-->
+<!--src="lien_internet_distant" alt="nom_de_image" pour les autres atribut il faut consulter la-->
+<!--documentation-->
+                <img src="https://imgr.gameblog.fr/img/news/424172_645200049c81b.jpg?width=900&height=&aspect_ratio=900:&ver=1" alt="Berserker!" height="200" width="300">
+                <hr>
+
+
+        <h2>Les liens</h2>
+
+            <h3>Lien redirige sur une page internet</h3>
+
+    <!--les atrributs de balises sont des parametres specifique au traitement de l'affichage de la balise, exemple avec la balise <a></a> : -->
+                <a href="https://www.google.com" target="_blank">Google</a>
+
+            <h3>Lien qui redirige sur une page html local</h3>
+
+                <a href="/index.html" target="_blank">Indexe Page</a>
+
+            <h3>Lien avec image redirige vers la source souhaite</h3>
+
+                <a href="https://serieously.ouest-france.fr/berserk-le-manga-culte-prepare-son-grand-retour-et-cest-pour-bientot/" target="_blank">
+                    <img src="/assets/berserk.jpg" alt="Berserk!" height="300px" width="200px">
+                </a>
 
 </body>
 </html>
